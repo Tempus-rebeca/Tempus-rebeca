@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner-arcade.svg" alt="Rebeca Lima - banner arcade com a Safira correndo" width="100%">
+  <img src="./banner-arcade.svg?v=2" alt="Rebeca Lima - banner arcade com a Safira correndo" width="100%">
 </p>
 
 <p align="center">
