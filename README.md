@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=800&color=C86BFF&center=true&vCenter=true&width=600&lines=PRESS+START+TO+CONTINUE...;DEV+MOBILE+%2B+WEB;FLUTTER+%E2%80%A2+PHP%2FLARAVEL;RADIOLOGIA+%2B+TECNOLOGIA" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=800&color=C86BFF&center=true&vCenter=true&width=600&lines=PRESS+START+TO+CONTINUE...;DEV+MOBILE+%2B+WEB;FLUTTER+%E2%80%A2+PHP%2FLARAVEL;PLAYER+1+%2B+SAFIRA" alt="Typing SVG">
 </p>
 
 ## 🕹️ PLAYER 1: REBECA
@@ -11,7 +11,6 @@
 ```
 > CLASSE ....... Desenvolvedora (Flutter / PHP / Laravel)
 > GUILDA ....... Tempus Tecnologia
-> SIDE QUEST ... Tecnologia em Radiologia (IDOR) + Sistemas para Internet (Estácio)
 > LOCAL ........ Rio de Janeiro, RJ
 > PET .......... Safira 🐾 (mistura de border collie, co-op player)
 ```
