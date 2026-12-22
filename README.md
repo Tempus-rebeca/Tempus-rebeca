@@ -12,7 +12,7 @@
 > CLASSE ....... Desenvolvedora (Flutter / PHP / Laravel)
 > GUILDA ....... Tempus Tecnologia
 > LOCAL ........ Rio de Janeiro, RJ
-> PET .......... Safira 🐾 (mistura de border collie, co-op player)
+> PET .......... Safira 🐾 (mascot)
 ```
 
 ## 🎮 INVENTÁRIO
