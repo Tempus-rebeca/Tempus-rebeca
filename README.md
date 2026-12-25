@@ -29,16 +29,16 @@
 ## 👾 HIGH SCORE (contribuições)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tempus-rebeca/Tempus-rebeca/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tempus-rebeca/Tempus-rebeca/output/pacman-contribution-graph.svg">
-  <img alt="pac-man comendo meu gráfico de contribuições" src="https://raw.githubusercontent.com/Tempus-rebeca/Tempus-rebeca/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/noia-rebeca/noia-rebeca/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/noia-rebeca/noia-rebeca/output/pacman-contribution-graph.svg">
+  <img alt="pac-man comendo meu gráfico de contribuições" src="https://raw.githubusercontent.com/noia-rebeca/noia-rebeca/output/pacman-contribution-graph.svg">
 </picture>
 
 ## 📡 CONTINUE?
 
 <p>
   <a href="https://linkedin.com/in/rebeca-lima-5167b5227"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://instagram.com/noiia_rebeca"><img src="https://img.shields.io/badge/Instagram-C86BFF?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://instagram.com/noia_rebeca"><img src="https://img.shields.io/badge/Instagram-C86BFF?style=for-the-badge&logo=instagram&logoColor=white"></a>
 </p>
 
 <p align="center"><sub>GAME OVER? nunca. 🐾 INSERT COIN</sub></p>
